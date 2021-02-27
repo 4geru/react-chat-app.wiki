@@ -1,3 +1,7 @@
+# 配色について
+ここの吹き出しの配色を使う
+https://saruwakakun.com/html-css/reference/speech-bubble
+
 # サイドモーダルの使い方めっちゃいい
 
 > 1. Sidebar template
